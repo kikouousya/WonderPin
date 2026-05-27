@@ -1,0 +1,38 @@
+# Rust build artifacts
+/target/
+**/*.rs.bk
+
+# Cargo / rustup local overrides
+/.cargo/
+
+# IDE and editor
+.idea/
+.vscode/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and diagnostics
+*.log
+/debug.log
+/errors_latest.txt
+
+# Python virtual environments and caches (for matting tools)
+**/.venv/
+**/venv/
+**/__pycache__/
+**/*.pyc
+
+# Generated docs
+/doc/
+
+# Local env/secrets
+.env
+.env.*
+!.env.example
+
+# Temp files
+*.tmp
+*.temp
