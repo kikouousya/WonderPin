@@ -199,26 +199,26 @@ unsafe extern "system" fn tray_wndproc(
 
 unsafe fn show_popup_menu(hwnd: HWND) -> io::Result<()> {
     let menu = CreatePopupMenu().map_err(|err| io::Error::other(err.to_string()))?;
-    let s1 = t("tray.show_status", None);
+    // let s1 = t("tray.show_status", None);
     let s2 = t("tray.paste_clipboard", None);
     let s3 = t("tray.show_all_hidden", None);
-    let s4 = t("tray.toggle_solo", None);
-    let s5 = t("tray.save_layout", None);
+    // let s4 = t("tray.toggle_solo", None);
+    // let s5 = t("tray.save_layout", None);
     let s6 = t("tray.destroy_all", None);
     let s7 = t("tray.settings", None);
-    let s8 = t("tray.create_board", None);
-    let s9a = t("tray.show_unposted", None);
+    // let s8 = t("tray.create_board", None);
+    // let s9a = t("tray.show_unposted", None);
     let s9 = t("tray.exit", None);
 
-    append_menu(menu, CMD_SHOW_STATUS, &s1)?;
+    // append_menu(menu, CMD_SHOW_STATUS, &s1)?;
     append_menu(menu, CMD_PASTE_CLIPBOARD, &s2)?;
     append_menu(menu, CMD_SHOW_ALL_HIDDEN, &s3)?;
-    append_menu(menu, CMD_TOGGLE_SOLO, &s4)?;
-    append_menu(menu, CMD_SAVE_LAYOUT, &s5)?;
+    // append_menu(menu, CMD_TOGGLE_SOLO, &s4)?;
+    // append_menu(menu, CMD_SAVE_LAYOUT, &s5)?;
     append_menu(menu, CMD_DESTROY_ALL, &s6)?;
     append_menu(menu, CMD_OPEN_SETTINGS, &s7)?;
-    append_menu(menu, CMD_CREATE_BOARD, &s8)?;
-    append_menu(menu, CMD_SHOW_UNPOSTED, &s9a)?;
+    // append_menu(menu, CMD_CREATE_BOARD, &s8)?;
+    // append_menu(menu, CMD_SHOW_UNPOSTED, &s9a)?;
     append_menu(menu, CMD_EXIT, &s9)?;
 
     let mut pt = POINT::default();
